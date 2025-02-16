@@ -9,6 +9,12 @@ public class App {
     }
 
     public static void main(String[] args) {
-        System.out.println(new App().getGreeting());
+        //System.out.println(new App().getGreeting());
+        StandardCalculator calc=new StandardCalculator();
+        calc.add(1,2);
+        calc.subtract(10,2);
+        calc.multiply(11,2);
+        calc.divide(16,2);
+        System.out.println(calc.getResult());
     }
 }
